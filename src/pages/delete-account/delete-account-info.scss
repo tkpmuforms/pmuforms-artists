@@ -1,0 +1,36 @@
+.delete-account-info {
+  min-height: 100vh;
+  background: #fff;
+
+  &__bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+  }
+
+  &__brand {
+    font-size: 18px;
+    font-weight: 700;
+    color: #8e2d8e;
+  }
+
+  &__action {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 16px;
+    background: #8e2d8e;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+      background: #5c005c;
+    }
+  }
+}
