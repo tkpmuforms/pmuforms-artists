@@ -77,6 +77,9 @@ const ContactUsPage = lazy(
   () => import("../pages/contact-support/contactUs.tsx")
 );
 
+const DeleteAccountInfoPage = lazy(
+  () => import("../pages/delete-account/DeleteAccountInfoPage.tsx")
+);
 const PrivacyPolicyPage = lazy(
   () => import("../pages/privacy-policy/PrivacyPolicy.tsx")
 );
@@ -302,6 +305,16 @@ export const nonAuthRoutes: RouteProps[] = [
     element: (
       <Suspense fallback={null}>
         <JoinTeamPage />
+      </Suspense>
+    ),
+    breadcrumbs: [],
+  },
+  {
+    // how to delete an account; linked from the store listings, so public
+    path: "/delete-account",
+    element: (
+      <Suspense fallback={null}>
+        <DeleteAccountInfoPage />
       </Suspense>
     ),
     breadcrumbs: [],
